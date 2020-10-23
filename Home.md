@@ -1,0 +1,1 @@
+[Functions](https://github.com/krishnanaredla/Orca/blob/master/docs/orca/spark/functions.md)
